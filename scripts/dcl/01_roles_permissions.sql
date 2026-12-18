@@ -1,0 +1,6 @@
+-- Run only as a PostgreSQL administrator in a local practice database.
+-- CREATE ROLE practice_reader LOGIN PASSWORD 'replace_with_a_strong_local_password';
+-- GRANT CONNECT ON DATABASE python_fastapi_practice TO practice_reader;
+-- GRANT USAGE ON SCHEMA public TO practice_reader;
+-- GRANT SELECT ON ALL TABLES IN SCHEMA public TO practice_reader;
+-- REVOKE SELECT ON employees FROM practice_reader;
